@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления производственной линией — продвинутый уровень</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="dashboard">
+        <h1 class="dashboard__title">Панель управления производственной линией (вариант 12)</h1>
+
+        <section class="panel">
+            <h2 class="panel__title">Вложенная группировка (reduce)</h2>
+            <ul id="nested-group-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Цепочки методов (filter + reduce, map + sort + join)</h2>
+            <ul id="chain-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Валидация данных (some / every)</h2>
+            <ul id="validation-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Составной поиск (find / findIndex)</h2>
+            <ul id="find-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">CSV-обмен (join / split) и обработка</h2>
+            <ul id="csv-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Стабильность сортировки и граничные случаи</h2>
+            <ul id="edge-results" class="panel__list"></ul>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
