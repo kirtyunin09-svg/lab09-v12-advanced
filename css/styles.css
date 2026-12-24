@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f4f8;
+    color: #1f2933;
+    padding: 24px;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.dashboard__title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2b2d42;
+}
+
+.panel {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.panel__title {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #3d405b;
+    border-bottom: 1px solid #e0e1e9;
+    padding-bottom: 6px;
+}
+
+.panel__list {
+    list-style: none;
+}
+
+.panel__item {
+    padding: 4px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    border-bottom: 1px dashed #e0e1e9;
+}
+
+.panel__item:last-child {
+    border-bottom: none;
+}
